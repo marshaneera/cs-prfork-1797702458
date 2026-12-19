@@ -1,4 +1,0 @@
-{
-  "name": "base-benign",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04"
-}
